@@ -2,6 +2,8 @@
 
 15:03
 
+(note: the p in front of the number is just to order it correctly)
+
 So, the first playtest was earlier, and I will now review the feedback from it.
 
 1. Did you win?
